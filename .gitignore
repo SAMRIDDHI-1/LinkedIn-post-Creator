@@ -23,5 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 .env
+<<<<<<< HEAD
 
 .vercel
+=======
+>>>>>>> 75596b4342623c36b7508c464dc1ae62d369fe59
